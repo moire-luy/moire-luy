@@ -1,6 +1,6 @@
 [![moiré](cover.png)](https://moire-luy.github.io/)
 
-**류우상**. 차트(CHAART) 디자인 리드입니다. 개인 작업은 모아레(Moiré)라는 이름으로 공개합니다.
+**류우상**. 차트(CHAART) 디자인 리드입니다. 개인 작업에는 모아레(Moiré)라는 이름을 씁니다.
 
 **Woosang Luy**, Design Lead at CHAART. I publish my independent work as Moiré.
 
